@@ -1,4 +1,4 @@
-# TicTacToe Game in Pyton
+# TicTacToe Game in Python
 
 ## Usage
 
